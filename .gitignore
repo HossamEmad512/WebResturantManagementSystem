@@ -40,3 +40,34 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# .NET build files
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# Visual Studio
+**/.vs/
+
+# IDE
+.idea/
+.vscode/
+
+# Git internals
+**/.git/
+
+# User settings
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
